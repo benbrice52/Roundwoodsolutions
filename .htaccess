@@ -24,7 +24,12 @@ RewriteRule ^(commercial-landscaping-kent|grounds-maintenance-kent-commercial-pr
 
 # 301 redirects - old slugs that were renamed (different text, not just format)
 RewriteRule ^blog/commercial-hard-landscaping-kent-a-guide-for-business-property-owners$ https://www.roundwoodsolutions.co.uk/blog/commercial-hard-landscaping-kent-guide-for-business-owners [R=301,L]
-RewriteRule ^blog/corporate-landscape-maintenance-kent-business-parks-commercial-properties$ https://www.roundwoodsolutions.co.uk/blog/corporate-landscape-maintenance-kent-complete-guide-for-business-parks-commercial-properties-2026 [R=301,L]
+RewriteRule ^blog/corporate-landscape-maintenance-kent-business-parks-commercial-properties$ https://www.roundwoodsolutions.co.uk/blog/corporate-landscape-maintenance-kent-complete-guide-for-business-parks-commercial-properties [R=301,L]
+
+# 301 redirects - year removed from blog slugs (Dec 2026)
+RewriteRule ^blog/why-january-is-the-perfect-time-to-plan-your-commercial-grounds-maintenance-for-2026$ https://www.roundwoodsolutions.co.uk/blog/why-january-is-the-perfect-time-to-plan-your-commercial-grounds-maintenance [R=301,L]
+RewriteRule ^blog/professional-ground-maintenance-services-in-kent-what-to-expect-in-2026$ https://www.roundwoodsolutions.co.uk/blog/professional-ground-maintenance-services-in-kent-what-to-expect [R=301,L]
+RewriteRule ^blog/corporate-landscape-maintenance-kent-complete-guide-for-business-parks-commercial-properties-2026$ https://www.roundwoodsolutions.co.uk/blog/corporate-landscape-maintenance-kent-complete-guide-for-business-parks-commercial-properties [R=301,L]
 
 # 301 redirect - removed post (was in old sitemap and internal links, never published)
 RewriteRule ^blog[/-]commercial-garden-design-kent(\.html)?$ https://www.roundwoodsolutions.co.uk/commercial-landscaping-kent [R=301,L]
